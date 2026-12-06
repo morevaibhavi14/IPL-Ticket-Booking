@@ -1,0 +1,566 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>IPL 2026 Ticket Booking</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #f4f6fb;
+    color: #222;
+}
+
+header {
+    background: #101b3f;
+    color: white;
+    padding: 20px 7%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+header h2 {
+    color: #ffcc00;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 8px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #ffcc00;
+}
+
+.hero {
+    background: linear-gradient(120deg, #101b3f, #263e85);
+    color: white;
+    text-align: center;
+    padding: 100px 20px;
+}
+
+.hero h1 {
+    font-size: 38px;
+    margin-bottom: 20px;
+}
+
+.hero p {
+    font-size: 18px;
+    margin-bottom: 25px;
+}
+
+.btn {
+    display: inline-block;
+    background: #ffcc00;
+    color: #101b3f;
+    padding: 12px 25px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: bold;
+    margin: 5px;
+    border: none;
+    cursor: pointer;
+}
+
+.btn:hover {
+    background: #ffaa00;
+}
+
+section {
+    padding: 55px 7%;
+}
+
+section h2 {
+    text-align: center;
+    color: #101b3f;
+    margin-bottom: 25px;
+}
+
+.about, .guidelines {
+    background: white;
+}
+
+.about-content {
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    gap: 30px;
+}
+
+.about-content div {
+    min-width: 220px;
+}
+
+ul {
+    line-height: 2;
+    padding-left: 25px;
+}
+
+.filter {
+    margin-bottom: 20px;
+}
+
+select, input {
+    padding: 11px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    width: 100%;
+    margin-top: 7px;
+}
+
+.filter select {
+    width: 250px;
+}
+
+.table-container {
+    overflow-x: auto;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background: white;
+    min-width: 750px;
+}
+
+th, td {
+    padding: 14px;
+    border: 1px solid #ddd;
+    text-align: center;
+}
+
+th {
+    background: #101b3f;
+    color: white;
+}
+
+tr:nth-child(even) {
+    background: #eef1f8;
+}
+
+.book-btn {
+    background: #ffcc00;
+    padding: 8px 14px;
+    color: #101b3f;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.booking-area {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 25px;
+}
+
+.booking-form, .summary, .guideline-card {
+    background: white;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 3px 12px #00000012;
+}
+
+.booking-form label {
+    display: block;
+    margin-top: 15px;
+    font-weight: bold;
+}
+
+.summary p {
+    margin: 20px 0;
+    border-bottom: 1px solid #ddd;
+    padding-bottom: 10px;
+}
+
+.total {
+    color: #e06b00;
+    font-size: 24px;
+    font-weight: bold;
+}
+
+.guideline-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.guideline-card h3 {
+    color: #101b3f;
+    margin-bottom: 12px;
+}
+
+footer {
+    background: #101b3f;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+@media(max-width: 768px) {
+    header {
+        flex-direction: column;
+    }
+
+    nav {
+        text-align: center;
+    }
+
+    .hero h1 {
+        font-size: 28px;
+    }
+
+    .booking-area,
+    .guideline-container {
+        grid-template-columns: 1fr;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h2>🏏 IPL TICKETS</h2>
+    <nav>
+        <a href="#matches">Matches</a>
+        <a href="#booking">Book Ticket</a>
+        <a href="#mybookings">My Bookings</a>
+        <a href="#guidelines">Guidelines</a>
+    </nav>
+</header>
+
+<section class="hero">
+    <h1>Experience The Stadium Energy Live!</h1>
+    <p>Watch your favourite IPL teams live in action.</p>
+    <a href="#matches" class="btn">View Schedule</a>
+    <a href="#booking" class="btn">Book Ticket</a>
+</section>
+
+<section class="about">
+    <h2>About IPL 2026</h2>
+
+    <div class="about-content">
+        <div>
+            <h3>Popular Teams</h3>
+            <ul>
+                <li>Chennai Super Kings</li>
+                <li>Mumbai Indians</li>
+                <li>Royal Challengers Bengaluru</li>
+                <li>Kolkata Knight Riders</li>
+                <li>Rajasthan Royals</li>
+                <li>Sunrisers Hyderabad</li>
+                <li>Delhi Capitals</li>
+                <li>Punjab Kings</li>
+                <li>Gujarat Titans</li>
+                <li>Lucknow Super Giants</li>
+            </ul>
+        </div>
+
+        <div>
+            <h3>Major Match Venues</h3>
+            <ul>
+                <li>M. Chinnaswamy Stadium, Bengaluru</li>
+                <li>Wankhede Stadium, Mumbai</li>
+                <li>MA Chidambaram Stadium, Chennai</li>
+                <li>Eden Gardens, Kolkata</li>
+                <li>Narendra Modi Stadium, Ahmedabad</li>
+                <li>Arun Jaitley Stadium, Delhi</li>
+            </ul>
+        </div>
+    </div>
+</section>
+
+<section id="matches">
+    <h2>IPL Match Schedule</h2>
+
+    <div class="filter">
+        <label><b>Filter by Team:</b></label>
+        <select id="teamFilter">
+            <option value="all">All Teams</option>
+            <option>Chennai Super Kings</option>
+            <option>Mumbai Indians</option>
+            <option>Royal Challengers Bengaluru</option>
+            <option>Kolkata Knight Riders</option>
+            <option>Rajasthan Royals</option>
+            <option>Sunrisers Hyderabad</option>
+            <option>Delhi Capitals</option>
+            <option>Punjab Kings</option>
+            <option>Gujarat Titans</option>
+            <option>Lucknow Super Giants</option>
+        </select>
+    </div>
+
+    <div class="table-container">
+    <table>
+        <thead>
+            <tr>
+                <th>Match No.</th>
+                <th>Teams</th>
+                <th>Date & Time</th>
+                <th>Venue</th>
+                <th>General</th>
+                <th>Premium</th>
+                <th>VIP</th>
+                <th>Action</th>
+            </tr>
+        </thead>
+
+        <tbody id="matchTable">
+            <tr data-teams="Chennai Super Kings,Mumbai Indians">
+                <td>1</td>
+                <td>CSK vs MI</td>
+                <td>15 April 2026, 7:30 PM</td>
+                <td>Chennai</td>
+                <td>₹800</td>
+                <td>₹1500</td>
+                <td>₹3000</td>
+                <td><button class="book-btn" data-match="CSK vs MI">Book</button></td>
+            </tr>
+
+            <tr data-teams="Royal Challengers Bengaluru,Kolkata Knight Riders">
+                <td>2</td>
+                <td>RCB vs KKR</td>
+                <td>18 April 2026, 7:30 PM</td>
+                <td>Bengaluru</td>
+                <td>₹900</td>
+                <td>₹1800</td>
+                <td>₹3500</td>
+                <td><button class="book-btn" data-match="RCB vs KKR">Book</button></td>
+            </tr>
+
+            <tr data-teams="Rajasthan Royals,Delhi Capitals">
+                <td>3</td>
+                <td>RR vs DC</td>
+                <td>20 April 2026, 7:30 PM</td>
+                <td>Jaipur</td>
+                <td>₹700</td>
+                <td>₹1400</td>
+                <td>₹2800</td>
+                <td><button class="book-btn" data-match="RR vs DC">Book</button></td>
+            </tr>
+
+            <tr data-teams="Sunrisers Hyderabad,Gujarat Titans">
+                <td>4</td>
+                <td>SRH vs GT</td>
+                <td>22 April 2026, 7:30 PM</td>
+                <td>Hyderabad</td>
+                <td>₹800</td>
+                <td>₹1600</td>
+                <td>₹3200</td>
+                <td><button class="book-btn" data-match="SRH vs GT">Book</button></td>
+            </tr>
+
+            <tr data-teams="Punjab Kings,Lucknow Super Giants">
+                <td>5</td>
+                <td>PBKS vs LSG</td>
+                <td>25 April 2026, 7:30 PM</td>
+                <td>Mohali</td>
+                <td>₹750</td>
+                <td>₹1500</td>
+                <td>₹3000</td>
+                <td><button class="book-btn" data-match="PBKS vs LSG">Book</button></td>
+            </tr>
+        </tbody>
+    </table>
+    </div>
+    <p style="margin-top:12px;color:#666;">Note: Match details and ticket prices are illustrative sample data for this project, not verified official fixtures.</p>
+</section>
+
+<section id="booking">
+    <h2>Book Your IPL Tickets</h2>
+
+    <div class="booking-area">
+
+        <form class="booking-form" id="bookingForm">
+            <h3>Ticket Booking Form</h3>
+
+            <label>Match</label>
+            <select id="match" required>
+                <option value="">Select Match</option>
+                <option>CSK vs MI</option>
+                <option>RCB vs KKR</option>
+                <option>RR vs DC</option>
+                <option>SRH vs GT</option>
+                <option>PBKS vs LSG</option>
+            </select>
+
+            <label>Stand Category</label>
+            <select id="stand" required>
+                <option value="General">General - ₹800</option>
+                <option value="Premium">Premium - ₹1500</option>
+                <option value="VIP">VIP - ₹3000</option>
+            </select>
+
+            <label>Number of Tickets</label>
+            <input type="number" id="quantity" min="1" max="10" value="1" required>
+
+            <label>Name</label>
+            <input type="text" id="name" placeholder="Enter your name" required>
+
+            <label>Email</label>
+            <input type="email" id="email" placeholder="Enter your email" required>
+
+            <label>Phone Number</label>
+            <input type="tel" id="phone" placeholder="Enter phone number" pattern="[0-9]{10}" required>
+
+            <button type="submit" class="btn">Confirm Booking</button>
+        </form>
+
+        <div class="summary">
+            <h3>Booking Summary</h3>
+
+            <p>Match: <b id="sumMatch">Not Selected</b></p>
+            <p>Stand: <b id="sumStand">General</b></p>
+            <p>Ticket Price: <b id="sumPrice">₹800</b></p>
+            <p>Quantity: <b id="sumQty">1</b></p>
+            <p>Total Amount:</p>
+            <div class="total" id="sumTotal">₹800</div>
+        </div>
+
+    </div>
+</section>
+
+<section id="mybookings">
+    <h2>My Ticket Bookings</h2>
+
+    <div class="table-container">
+    <table>
+        <thead>
+            <tr>
+                <th>Name</th>
+                <th>Match</th>
+                <th>Stand</th>
+                <th>Tickets</th>
+                <th>Total Amount</th>
+            </tr>
+        </thead>
+
+        <tbody id="bookingRecords">
+        </tbody>
+    </table>
+    </div>
+</section>
+
+<section id="guidelines" class="guidelines">
+    <h2>Ticket Booking Guidelines</h2>
+
+    <div class="guideline-container">
+
+        <div class="guideline-card">
+            <h3>🎫 Ticket Verification</h3>
+            <p>Carry your valid ticket and booking confirmation to enter the stadium. Follow the entry instructions.</p>
+        </div>
+
+        <div class="guideline-card">
+            <h3>🪪 ID Proof Requirement</h3>
+            <p>Carry a valid government-approved photo ID proof for ticket verification at the stadium.</p>
+        </div>
+
+        <div class="guideline-card">
+            <h3>🚫 Prohibited Items</h3>
+            <p>Weapons, fireworks, outside alcohol and other restricted items are not allowed inside the stadium.</p>
+        </div>
+
+    </div>
+</section>
+
+<footer>
+    <p>© 2026 IPL Ticket Booking Website | All Rights Reserved</p>
+    <p>Designed for Educational Project</p>
+</footer>
+
+<script>
+const prices = {
+    General: 800,
+    Premium: 1500,
+    VIP: 3000
+};
+
+const match = document.getElementById("match");
+const stand = document.getElementById("stand");
+const quantity = document.getElementById("quantity");
+
+function updateSummary() {
+    const price = prices[stand.value];
+    const qty = Number(quantity.value) || 0;
+
+    document.getElementById("sumMatch").textContent =
+        match.value || "Not Selected";
+
+    document.getElementById("sumStand").textContent = stand.value;
+    document.getElementById("sumPrice").textContent = "₹" + price;
+    document.getElementById("sumQty").textContent = qty;
+    document.getElementById("sumTotal").textContent =
+        "₹" + (price * qty);
+}
+
+match.addEventListener("change", updateSummary);
+stand.addEventListener("change", updateSummary);
+quantity.addEventListener("input", updateSummary);
+
+document.querySelectorAll(".book-btn").forEach(button => {
+    button.addEventListener("click", () => {
+        match.value = button.dataset.match;
+        updateSummary();
+        document.getElementById("booking").scrollIntoView();
+    });
+});
+
+document.getElementById("teamFilter").addEventListener("change", function() {
+    const selected = this.value;
+
+    document.querySelectorAll("#matchTable tr").forEach(row => {
+        const teams = row.dataset.teams;
+
+        row.style.display =
+            selected === "all" || teams.includes(selected)
+            ? ""
+            : "none";
+    });
+});
+
+document.getElementById("bookingForm").addEventListener("submit", function(e) {
+    e.preventDefault();
+
+    const name = document.getElementById("name").value;
+    const email = document.getElementById("email").value;
+    const phone = document.getElementById("phone").value;
+    const total = prices[stand.value] * Number(quantity.value);
+
+    const newRow = document.createElement("tr");
+
+    [name, match.value, stand.value, quantity.value, "₹" + total]
+        .forEach(value => {
+            const cell = document.createElement("td");
+            cell.textContent = value;
+            newRow.appendChild(cell);
+        });
+
+    document.getElementById("bookingRecords").appendChild(newRow);
+
+    alert("Booking added successfully!");
+
+    this.reset();
+    updateSummary();
+});
+ 
+updateSummary();
+</script>
+
+</body>
+</html>
