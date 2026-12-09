@@ -1,0 +1,120 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #f2f4f8;
+  color: #222;
+}
+
+nav {
+  background: #101b3f;
+  color: white;
+  padding: 20px 40px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+nav h2 {
+  margin: 0;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  margin: 10px;
+}
+
+#home {
+  background: #182957;
+  color: white;
+  text-align: center;
+  padding: 80px 20px;
+}
+
+#home h1 {
+  font-size: 36px;
+  margin-bottom: 15px;
+}
+
+#home p {
+  font-size: 18px;
+}
+
+#home a {
+  display: inline-block;
+  margin: 25px 10px 0;
+  color: white;
+  background: #e63946;
+  padding: 12px 22px;
+  text-decoration: none;
+  border-radius: 5px;
+}
+
+#matches {
+  text-align: center;
+  margin: 35px 0 20px;
+}
+
+.matches {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 20px;
+  padding: 20px;
+}
+
+.match-card {
+  background: white;
+  padding: 25px;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px #ccc;
+  text-align: center;
+}
+
+.match-card h3 {
+  margin-bottom: 15px;
+}
+
+.match-card p {
+  margin: 15px 0;
+}
+
+.match-card button {
+  background: #101b3f;
+  color: white;
+  border: none;
+  padding: 12px 22px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.match-card button:hover {
+  background: #e63946;
+}
+
+body > #root h3 {
+  text-align: center;
+  margin: 20px;
+}
+
+@media (max-width: 600px) {
+  nav {
+    flex-direction: column;
+    gap: 15px;
+    padding: 20px;
+  }
+
+  #home h1 {
+    font-size: 27px;
+  }
+
+  .matches {
+    grid-template-columns: 1fr;
+  }
+}
