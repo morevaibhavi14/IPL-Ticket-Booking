@@ -1,5 +1,6 @@
 
-// REUSABLE TOAST NOTIFICATION FUNCTION
+// ACTIVITY 4 - REUSABLE TOAST NOTIFICATION FUNCTION
+
 function showToast(message) {
     let toast = document.getElementById("toast");
 
@@ -27,3 +28,14 @@ function showToast(message) {
         toast.style.display = "none";
     }, 3000);
 }
+
+
+// ACTIVITY 5 - DOM MANIPULATION
+
+document.addEventListener("DOMContentLoaded", function () {
+
+    const demo = document.getElementById("demo");
+
+    demo.textContent = "IPL 2026 features exciting cricket matches between popular teams like CSK, MI, RCB and KKR. Fans can enjoy live matches and book their tickets online.";
+
+});
